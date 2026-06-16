@@ -8,32 +8,25 @@ import { StyleProvider } from "@/components/ui/StyleProvider";
 export default function Layout() {
   const navItems = [
   {
-    "name": "Home",
-    "href": "#hero"
+    "name": "Home",    "href": "#hero"
   },
   {
-    "name": "About",
-    "href": "#about"
+    "name": "About",    "href": "#about"
   },
   {
-    "name": "Features",
-    "href": "#features"
+    "name": "Features",    "href": "#features"
   },
   {
-    "name": "Pricing",
-    "href": "#pricing"
+    "name": "Pricing",    "href": "#pricing"
   },
   {
-    "name": "Products",
-    "href": "#products"
+    "name": "Products",    "href": "#products"
   },
   {
-    "name": "Metrics",
-    "href": "#metrics"
+    "name": "Metrics",    "href": "#metrics"
   },
   {
-    "name": "Testimonials",
-    "href": "#testimonials"
+    "name": "Testimonials",    "href": "#testimonials"
   }
 ];
 
@@ -43,10 +36,9 @@ export default function Layout() {
       <SectionErrorBoundary name="navbar">
         <NavbarFloatingLogo
       logo="Avantis"
+      logoImageSrc="http://img.b2bpic.net/free-photo/3d-render-camera-icon_460848-9851.jpg"
       ctaButton={{
-        text: "Get Started",
-        href: "#contact",
-      }}
+        text: "Get Started",        href: "#contact"}}
      navItems={navItems} />
       </SectionErrorBoundary>
       <main className="flex-grow">
@@ -57,42 +49,28 @@ export default function Layout() {
       brand="Avantis"
       columns={[
         {
-          title: "Platform",
-          items: [
+          title: "Platform",          items: [
             {
-              label: "Features",
-              href: "#",
-            },
+              label: "Features",              href: "#"},
             {
-              label: "Pricing",
-              href: "#",
-            },
+              label: "Pricing",              href: "#"},
           ],
         },
         {
-          title: "Support",
-          items: [
+          title: "Support",          items: [
             {
-              label: "Help",
-              href: "#",
-            },
+              label: "Help",              href: "#"},
             {
-              label: "Docs",
-              href: "#",
-            },
+              label: "Docs",              href: "#"},
           ],
         },
       ]}
       copyright="© 2024 Avantis Corp."
       links={[
         {
-          label: "Privacy",
-          href: "#",
-        },
+          label: "Privacy",          href: "#"},
         {
-          label: "Terms",
-          href: "#",
-        },
+          label: "Terms",          href: "#"},
       ]}
     />
       </SectionErrorBoundary>
