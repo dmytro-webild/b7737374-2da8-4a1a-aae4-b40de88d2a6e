@@ -36,6 +36,7 @@ export default function Layout() {
       <SectionErrorBoundary name="navbar">
         <NavbarFloatingLogo
       logo="Avantis"
+      logoImageSrc=""
       ctaButton={{
         text: "Get Started",        href: "#contact"}}
      navItems={navItems} />
